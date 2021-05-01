@@ -8,11 +8,15 @@ Check the [roadmap](https://github.com/st3v3nmw/obsidian-spaced-repetition/proje
 
 ## Navigation
 
-- [Reviewing flashcards](https://github.com/st3v3nmw/obsidian-spaced-repetition/wiki/Flashcards)
-    - [Remnote single-line style](https://github.com/st3v3nmw/obsidian-spaced-repetition/wiki/Flashcards#single-line-remnote-style)
-    - [Multi-line style](https://github.com/st3v3nmw/obsidian-spaced-repetition/wiki/Flashcards#multi-line)
-    - [Cloze cards](https://github.com/st3v3nmw/obsidian-spaced-repetition/wiki/Flashcards/_edit#cloze-cards)
-    - [Hotkeys](https://github.com/st3v3nmw/obsidian-spaced-repetition/wiki/Flashcards/_edit#faster-review)
-    - [Card context - automatic titles based on headings](https://github.com/st3v3nmw/obsidian-spaced-repetition/wiki/Flashcards/_edit#context)
-    - [Deleting cards](https://github.com/st3v3nmw/obsidian-spaced-repetition/wiki/Flashcards/_edit#deleting-cards)
-- [Reviewing entire notes](https://github.com/st3v3nmw/obsidian-spaced-repetition/wiki/Notes)
+- Flashcards
+    - [Cards Types](https://github.com/st3v3nmw/obsidian-spaced-repetition/wiki/Flashcards-Types)
+        - [Remnote single-line style](https://github.com/st3v3nmw/obsidian-spaced-repetition/wiki/Flashcards-Types#single-line-remnote-style)
+        - [Multi-line style](https://github.com/st3v3nmw/obsidian-spaced-repetition/wiki/Flashcards-Types#multi-line)
+        - [Cloze cards](https://github.com/st3v3nmw/obsidian-spaced-repetition/wiki/Flashcards-Types#cloze-cards)
+    - [Reviewing Cards](https://github.com/st3v3nmw/obsidian-spaced-repetition/wiki/Reviewing-flashcards)
+        - [Hotkeys](https://github.com/st3v3nmw/obsidian-spaced-repetition/wiki/Reviewing-flashcards#faster-review)
+        - [Card context - automatic titles based on headings](https://github.com/st3v3nmw/obsidian-spaced-repetition/wiki/Reviewing-flashcards#context)
+    - [Deleting cards](https://github.com/st3v3nmw/obsidian-spaced-repetition/wiki/Reviewing-flashcards#deleting-cards)
+- Notes
+    - [Reviewing entire notes](https://github.com/st3v3nmw/obsidian-spaced-repetition/wiki/Notes)
+    - [Incremental writing](https://github.com/st3v3nmw/obsidian-spaced-repetition/wiki/Incremental-writing)
