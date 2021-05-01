@@ -8,5 +8,5 @@ Check the [roadmap](https://github.com/st3v3nmw/obsidian-spaced-repetition/proje
 
 ## Navigation
 
-1. Reviewing flashcards
-2. Reviewing entire notes
+1. [Reviewing flashcards](https://github.com/st3v3nmw/obsidian-spaced-repetition/wiki/Flashcards)
+2. [Reviewing entire notes]((https://github.com/st3v3nmw/obsidian-spaced-repetition/wiki/Notes)
