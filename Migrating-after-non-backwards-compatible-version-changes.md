@@ -1,4 +1,4 @@
-# Migrating after non-backwards compatible changes
+# Migrating after non backwards compatible version changes
 
 ## Version 1.2.0 and lower
 
