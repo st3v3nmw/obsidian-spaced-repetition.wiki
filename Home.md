@@ -20,3 +20,6 @@ Check the [roadmap](https://github.com/st3v3nmw/obsidian-spaced-repetition/proje
 - Notes
     - [Reviewing entire notes](https://github.com/st3v3nmw/obsidian-spaced-repetition/wiki/Notes)
     - [Incremental writing](https://github.com/st3v3nmw/obsidian-spaced-repetition/wiki/Incremental-writing)
+- [Settings](https://github.com/st3v3nmw/obsidian-spaced-repetition/wiki/Settings)
+- [Spaced Repetition Algorithm implementation details](https://github.com/st3v3nmw/obsidian-spaced-repetition/wiki/Spaced-Repetition-Algorithm)
+- [Migrating after non backwards compatible version changes](https://github.com/st3v3nmw/obsidian-spaced-repetition/wiki/Migrating-after-non-backwards-compatible-version-changes)
