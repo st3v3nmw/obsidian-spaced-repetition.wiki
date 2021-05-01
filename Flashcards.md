@@ -33,6 +33,22 @@ the answer
 
 Note that multi-line flashcards should have a blank line after them.
 
+## Cloze cards
+
+You can easily add cloze deletion cards using `==highlights==`. Anything that is `==highlighted==` will be a cloze deletion.
+
+### Example
+
+```markdown
+We hold these truths to be self-evident, that all men are created equal,
+that they are endowed by their Creator with certain unalienable Rights,
+that among these are ==Life==, ==Liberty== and ==the pursuit of Happiness==.
+```
+
+The text above produces the following flashcard:
+
+<img src="https://raw.githubusercontent.com/st3v3nmw/obsidian-spaced-repetition/master/assets/cloze_sample.png" />
+
 ## Reviewing
 
 Once done creating cards, click on the crosshairs button on the left ribbon to start reviewing the flashcards. After a card is reviewed, a HTML comment is added containing the next review day, the interval, and the card's ease.
