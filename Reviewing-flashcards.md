@@ -1,5 +1,3 @@
-# Reviewing flashcards
-
 Once done creating cards, click on the crosshairs button on the left ribbon to start reviewing the flashcards. After a card is reviewed, a HTML comment is added containing the next review day, the interval, and the card's ease.
 
 ```
