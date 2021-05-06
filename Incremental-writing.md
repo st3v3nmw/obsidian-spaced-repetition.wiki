@@ -1,5 +1,3 @@
-# Incremental writing
-
 This was introduced [here](https://github.com/st3v3nmw/obsidian-spaced-repetition/issues/15) by @aviskase.
 
 Here's the YouTube video (it's in Russian, I think): [Yuliya Bagriy - Разгребатель инбокса заметок как у Andy Matuschak в Obsidian](https://www.youtube.com/watch?v=CF6SSHB74cs).
