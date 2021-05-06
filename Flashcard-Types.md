@@ -1,5 +1,3 @@
-# Flashcards Types
-
 Tag any notes that you'd like to put flashcards in as `#flashcards` (This can be configured in the settings). 
 
 ## Single-line (Remnote style)
