@@ -1,5 +1,3 @@
-# Migrating after non backwards compatible version changes
-
 ## Version 1.2.0 and lower
 
 Reviewing files has changed from opt-out to the more reasonable opt-in scheme. This caters for people with hundreds of notes. Now you need to tag the notes that you'd like to review (use `#review` by default).
