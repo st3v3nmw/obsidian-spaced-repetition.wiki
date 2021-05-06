@@ -1,5 +1,3 @@
-# Notes
-
 For the incremental writing guide, check [this](https://github.com/st3v3nmw/obsidian-spaced-repetition/wiki/Incremental-writing).
 
 ## "Philosophy"
