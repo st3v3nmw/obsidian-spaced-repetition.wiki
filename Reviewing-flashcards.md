@@ -48,3 +48,7 @@ The `Open file` link in the review modal allows you to open the file that contai
 ## Deleting cards
 
 To delete a card, simply delete the scheduling information & the card text.
+
+## Topic Decks
+
+You can create different decks for different topics using #tags.
