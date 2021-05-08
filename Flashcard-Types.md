@@ -1,4 +1,5 @@
-Tag any notes that you'd like to put flashcards in as `#flashcards` (This can be configured in the settings). 
+Tag any notes that you'd like to put flashcards in as `#flashcards` (This can be configured in the settings).\
+As of v1.4.3, you can use different tags to create different card decks. 
 
 ## Single-line (Remnote style)
 
