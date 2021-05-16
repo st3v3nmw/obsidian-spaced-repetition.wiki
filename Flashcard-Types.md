@@ -3,7 +3,7 @@ As of v1.4.3, you can use different tags to create different card decks.
 
 ## Single-line (Remnote style)
 
-The prompt and the answer are separated by `::`.
+The prompt and the answer are separated by `::` (this can be configured in settings).
 
 ```markdown
 the question goes on this side::answer goes here!
@@ -11,7 +11,7 @@ the question goes on this side::answer goes here!
 
 ## Multi-line
 
-The front and the back of the card are separated by `?`.
+The front and the back of the card are separated by `?` (this can be configured in settings).
 
 ```markdown
 Front of multiline
