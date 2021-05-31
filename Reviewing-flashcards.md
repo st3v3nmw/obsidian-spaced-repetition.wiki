@@ -14,7 +14,7 @@ To review faster, use the following keyboard shortcuts:
 - `Space/Enter` => Show answer
 - `0` => Reset card's progress (Sorta like `Again` in Anki)
 - `1` => Review as `Hard`
-- `2` => Review as `Good`
+- `2` or `Space` => Review as `Good`
 - `3` => Review as `Easy`
 
 ## Context
