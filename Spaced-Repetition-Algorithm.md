@@ -1,3 +1,5 @@
+Note that this hasn't been updated in a while, please see the [code](https://github.com/st3v3nmw/obsidian-spaced-repetition/blob/master/src/sched.ts).
+
 (It's the same as that used for flashcards - apart from the PageRanks)
 
 -   The algorithm is a variant of [Anki's algorithm](https://faqs.ankiweb.net/what-spaced-repetition-algorithm.html) which is based on the [SM-2 algorithm](https://www.supermemo.com/en/archives1990-2015/english/ol/sm2).
