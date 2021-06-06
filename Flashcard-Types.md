@@ -1,6 +1,3 @@
-Tag any notes that you'd like to put flashcards in as `#flashcards` (This can be configured in the settings).\
-As of v1.4.3, you can use different tags to create different card decks. 
-
 ## Single-line (Remnote style)
 
 The prompt and the answer are separated by `::` (this can be configured in settings).
