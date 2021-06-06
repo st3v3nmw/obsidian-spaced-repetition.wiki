@@ -1,4 +1,4 @@
-![Screenshot from 2021-06-05 19-28-24](https://user-images.githubusercontent.com/43380836/120898656-78125b00-c634-11eb-8e0b-72e1d4e3b9cc.png)
+![Screenshot from 2021-06-05 19-28-24](https://user-images.githubusercontent.com/43380836/120922211-78603400-c6d0-11eb-9d09-bdd5df1c9112.png)
 
 ## Using Obsidian Tags
 
