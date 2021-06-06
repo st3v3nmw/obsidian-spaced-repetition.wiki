@@ -1,4 +1,4 @@
-![Screenshot from 2021-06-05 19-28-24](https://user-images.githubusercontent.com/43380836/120922211-78603400-c6d0-11eb-9d09-bdd5df1c9112.png)
+![Screenshot from 2021-06-05 19-28-24](https://user-images.githubusercontent.com/43380836/120922211-78603400-c6d0-11eb-9d09-bdd5df1c9112.png) \
 The green and blue counts on the right of each deck name represent due and new cards respectively. 
 
 ## Using Obsidian Tags
