@@ -10,4 +10,4 @@ Note that `#flashcards` will match nested tags like `#flashcards/subdeck/subdeck
 ## Using Folder Structure
 
 i.e. `Folder/sub-folder/sub-sub-folder` ⇔ `Deck/sub-deck/sub-sub-deck` \
-This is an alternative to the option above and can be enabled in settings.
+This is an alternative to the tagging option and can be enabled in settings.
