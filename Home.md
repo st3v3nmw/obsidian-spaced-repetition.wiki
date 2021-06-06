@@ -7,6 +7,7 @@ Check the [roadmap](https://github.com/st3v3nmw/obsidian-spaced-repetition/proje
 ## Navigation
 
 - Flashcards
+    - [Decks](https://github.com/st3v3nmw/obsidian-spaced-repetition/wiki/Decks)
     - [Cards Types](https://github.com/st3v3nmw/obsidian-spaced-repetition/wiki/Flashcard-Types)
         - [Remnote single-line style](https://github.com/st3v3nmw/obsidian-spaced-repetition/wiki/Flashcard-Types#single-line-remnote-style)
         - [Multi-line style](https://github.com/st3v3nmw/obsidian-spaced-repetition/wiki/Flashcard-Types#multi-line)
