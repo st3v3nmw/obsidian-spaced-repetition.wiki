@@ -1,3 +1,5 @@
+![Screenshot from 2021-06-05 19-28-24](https://user-images.githubusercontent.com/43380836/120898656-78125b00-c634-11eb-8e0b-72e1d4e3b9cc.png)
+
 ## Using Obsidian Tags
 
 1. Specify flashcard tags in settings (`#flashcards` is the default).
