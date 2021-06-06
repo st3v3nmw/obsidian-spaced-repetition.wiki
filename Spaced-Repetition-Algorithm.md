@@ -1,4 +1,4 @@
-Note that this hasn't been updated in a while, please see the [code](https://github.com/st3v3nmw/obsidian-spaced-repetition/blob/master/src/sched.ts).
+⚠️ Note that this hasn't been updated in a while, please see the [code](https://github.com/st3v3nmw/obsidian-spaced-repetition/blob/master/src/sched.ts).
 
 (It's the same as that used for flashcards - apart from the PageRanks)
 
