@@ -1,3 +1,5 @@
+Check [this](https://github.com/st3v3nmw/obsidian-spaced-repetition/wiki/Decks) for deck creation.
+
 ## Single-line (Remnote style)
 
 The prompt and the answer are separated by `::` (this can be configured in settings).
