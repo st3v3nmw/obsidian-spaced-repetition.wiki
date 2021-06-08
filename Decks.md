@@ -12,6 +12,6 @@ Note that `#flashcards` will match nested tags like `#flashcards/subdeck/subdeck
 
 ## Using Folder Structure
 
-The plugin will search for folders that contain flashcards & use their paths to create decks & sub-decks \
+The plugin will automatically search for folders that contain flashcards & use their paths to create decks & sub-decks \
 i.e. `Folder/sub-folder/sub-sub-folder` ⇔ `Deck/sub-deck/sub-sub-deck` \
 This is an alternative to the tagging option and can be enabled in settings.
