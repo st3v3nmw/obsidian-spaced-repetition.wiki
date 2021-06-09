@@ -29,8 +29,6 @@ same goes for
 the answer
 ```
 
-Note that multi-line flashcards should have a blank line after them.
-
 ## Cloze cards
 
 You can easily add cloze deletion cards using `==highlights==`. Anything that is `==highlighted==` will be a cloze deletion.
@@ -46,3 +44,5 @@ that among these are ==Life==, ==Liberty== and ==the pursuit of Happiness==.
 The text above produces the following flashcard:
 
 <img src="https://raw.githubusercontent.com/st3v3nmw/obsidian-spaced-repetition/master/assets/cloze_sample.png" />
+
+To work, cloze cards should have a blank line after them.
