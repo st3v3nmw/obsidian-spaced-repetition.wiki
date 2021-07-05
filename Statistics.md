@@ -1,4 +1,5 @@
-The statistics section can be accessed using the `View Statistics` command. It requires the Obsidian Charts plugin to work.
+The statistics section can be accessed using the `View Statistics` command. It requires the Obsidian Charts plugin to work. \
+It needs a lot of work though, & is mostly there as a proof of concept to see if the stats section can be done using the Obsidian Charts plugin.
 
 ## Forecast
 
