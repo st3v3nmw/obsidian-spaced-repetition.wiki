@@ -4,7 +4,7 @@ Spaced repetition? [Basics](https://ncase.me/remember/), [Detailed](https://www.
 
 Check the [roadmap](https://github.com/st3v3nmw/obsidian-spaced-repetition/projects/1) for upcoming features. Raise an issue [here](https://github.com/st3v3nmw/obsidian-spaced-repetition/issues) if you have a feature request, a bug-report, or some feedback.
 
-To help translate the plugin to another language, copy the entries from `src/lang/locale/en.ts` to the proper file in `locales` (i.e. `fr.ts` for French, or `sw.ts` for Swahili), and then open a pull request. Thanks!
+To help translate the plugin to another language, fork this repository, copy the entries from `src/lang/locale/en.ts` to the proper file in `locales` (i.e. `fr.ts` for French, or `sw.ts` for Swahili), and then open a pull request. Thanks!
 
 ## Navigation
 
