@@ -1,6 +1,6 @@
 Check [this](https://github.com/st3v3nmw/obsidian-spaced-repetition/wiki/Decks) for deck creation.
 
-## Single-line (Remnote style)
+## Single-line Basic (Remnote style)
 
 The prompt and the answer are separated by `::` (this can be configured in settings).
 
@@ -8,7 +8,17 @@ The prompt and the answer are separated by `::` (this can be configured in setti
 the question goes on this side::answer goes here!
 ```
 
-## Multi-line
+## Single-line Reversed
+
+Creates two cards `side1:::side2` & the reversed version `side2:::side1`.
+
+The prompt and the answer are separated by `:::` (this can be configured in settings).
+
+```markdown
+the question goes on this side:::answer goes here!
+```
+
+## Multi-line Basic
 
 The front and the back of the card are separated by `?` (this can be configured in settings).
 
@@ -25,6 +35,29 @@ As per the definition
 of "multiline" the prompt
 can be on multiple lines
 ?
+same goes for
+the answer
+```
+
+## Multi-line Reversed
+
+Creates two cards `side1??side2` & the reversed version `side2??side1`.
+
+The front and the back of the card are separated by `??` (this can be configured in settings).
+
+```markdown
+Front of multiline
+??
+Backside of multiline card
+```
+
+These can also span over multiple lines as long as both sides "touch" the `??`:
+
+```
+As per the definition
+of "multiline" the prompt
+can be on multiple lines
+??
 same goes for
 the answer
 ```
