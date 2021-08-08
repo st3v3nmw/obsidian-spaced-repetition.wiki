@@ -1,5 +1,7 @@
 Check [this](https://github.com/st3v3nmw/obsidian-spaced-repetition/wiki/Decks) for deck creation.
 
+[Piotr Wozniak's 20 rules of knowledge formulation](https://supermemo.guru/wiki/20_rules_of_knowledge_formulation) is a great introduction on proper flashcard creation.
+
 ## Single-line Basic (Remnote style)
 
 The prompt and the answer are separated by `::` (this can be configured in settings).
