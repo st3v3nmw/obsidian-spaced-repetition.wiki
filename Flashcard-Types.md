@@ -32,7 +32,7 @@ Backside of multiline card
 
 These can also span over multiple lines as long as both sides "touch" the `?`:
 
-```
+```markdown
 As per the definition
 of "multiline" the prompt
 can be on multiple lines
@@ -55,7 +55,7 @@ Backside of multiline card
 
 These can also span over multiple lines as long as both sides "touch" the `??`:
 
-```
+```markdown
 As per the definition
 of "multiline" the prompt
 can be on multiple lines
@@ -66,16 +66,5 @@ the answer
 
 ## Cloze cards
 
-You can easily add cloze deletion cards using `==highlights==`. Anything that is `==highlighted==` will be a cloze deletion.
-
-### Example
-
-```markdown
-We hold these truths to be self-evident, that all men are created equal,
-that they are endowed by their Creator with certain unalienable Rights,
-that among these are ==Life==, ==Liberty== and ==the pursuit of Happiness==.
-```
-
-The text above produces the following flashcard:
-
-<img src="https://raw.githubusercontent.com/st3v3nmw/obsidian-spaced-repetition/master/assets/cloze_sample.png" />
+You can easily add cloze deletion cards using `==highlights==` or `**bolded text**`. Highlighted text or bolded text become cloze deletions. \
+These can be turned on or off in settings.
