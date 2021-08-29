@@ -36,7 +36,7 @@ export default {
 }
 ```
 
-<sup>A part of that last one is uhh, Google translated, I have a working understanding of Swahili but not enough to write computerese lol.</sup>
+<sub><sup>A part of that last one is uhh, Google translated, I have a working understanding of Swahili but not enough to write computerese lol.</sup></sub>
 
 Please note that:
 1. Only the strings(templates) on the right of the key should be translated.
